@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body
+            {
+                background-color:#fffff9;
+            }
+            .title
+            {
+                color:#f78181;
+                font-size:56px;
+                white-space: pre-wrap;
+                text-align: center;
+                line-height: 150px;
+            }
+            .word
+            {
+                color:#f59a9a;
+                font-size:28px;
+                font-weight:500;
+                white-space: pre-wrap;
+            }
+            .box1 {
+            width: 70px;
+            height: 30px;
+            border: 1px dashed #ff6700;
+            border-radius: 18px;        
+            background-color: #f9e2d0;  
+            padding: 12px;        
+            color:#ac5c5c;      
+            font-size:Large;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="word">Dear Tom,</div>
+        <div class="word">      I'm so glad to hear that you are comint to Beijing . I've read your e-mail , but I want to know more information . </div>
+        <div class="word">      First , could you tell me when you will arrive in beijing ? Then , I wonder if you'd like to come to my house to meet my family . They are really nice and friendly . Next , can you tell me what places of interest you want to visit ? I can give you some advice on what you can do and what you can't do when you visit them . Finally , I wonder what local food you like to eat.</div>
+        <div class="word">      I really hope you will have a good time in Beijing.</div>
+        <div class="box1"id="p1">return</div>
+        <script>
+        const p1 = document.getElementById('p1');
+        p1.addEventListener('click', function() {
+            window.location.href = 'English.html';
+            /* window.open('https://www.google.com', '_blank');*/});
+        </script>
+    </body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+        body
+        {
+            background-color:#fffff9
+        }
+        h1 
+        {
+            color:#f59a9a;
+            font-size:xx-Large;
+        }
+        .h1
+        {
+            color:#f59a9a;
+            font-size:xx-Large;
+            font-weight: 600;
+        }
+        .box1 {
+            width: 70px;
+            height: 30px;
+            border: 2px dashed #ff6700;
+            border-radius: 18px;        
+            background-color: #f9e2d0;  
+            padding: 12px;        
+            color:#ac5c5c;      
+            font-size:Large;
+        }
+        </style>
+    </head>
+    <body>
+        <h1>Grade 9 English </h1>
+        <div class="h1" id="u1">Unit 1 Sample Essay</div>
+        <div class="h1" id="u2">Unit 2 Sample Essay</div>
+        <div class="h1" id="u31">Unit 3-1 Sample Essay</div>
+        <div class="h1" id="u32">Unit 3-2 Sample Essay</div>
+        <div class="h1" id="u4">Unit 4 Sample Essay</div>
+        <div class="h1" id="u5">Unit 5 Sample Essay</div>
+        <div class="h1" id="u6">Unit 6 Sample Essay</div>
+        <div class="h1" id="ot">Others</div>
+        <script>
+        const u1 = document.getElementById('u1');
+        const u2 = document.getElementById('u2');
+        const u31 = document.getElementById('u31');
+        const u32 = document.getElementById('u32');
+        const u4 = document.getElementById('u4');
+        const u5 = document.getElementById('u5');
+        const u6 = document.getElementById('u6');
+        const p2 = document.getElementById('ot');
+        u1.addEventListener('click', function() {
+            window.location.href = 'Unit1.html';});
+        u2.addEventListener('click', function() {
+            window.location.href = 'Unit2.html';});
+        u31.addEventListener('click', function() {
+            window.location.href = 'Unit3-1.html';});
+        u32.addEventListener('click', function() {
+            window.location.href = 'Unit3-2.html';});
+        u4.addEventListener('click', function() {
+            window.location.href = 'Unit4.html';});
+        u5.addEventListener('click', function() {
+            window.location.href = 'Unit5.html';});
+        u6.addEventListener('click', function() {
+            window.location.href = 'Unit6.html';});
+        p2.addEventListener('click', function() {
+            window.location.href = 'knowledge-points.html';});
+        </script>
+    </body>
+</html>
